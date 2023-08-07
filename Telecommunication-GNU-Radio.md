@@ -1,0 +1,7 @@
+<a href="https://ibb.co/swWg5v5"><img src="https://i.ibb.co/pzh1WvW/Gnuradio-logo-svg.png" alt="Gnuradio-logo-svg" border="0"></a> 
+
+[GNU Radio](https://github.com/gnuradio/gnuradio.git) is a free graphical programming development toolkit that provides digital signal processing for [software-defined radios](https://en.wikipedia.org/wiki/Software-defined_radio) and [signal-processing](https://en.wikipedia.org/wiki/Signal_processing) systems. It can be used with external [RF](https://en.wikipedia.org/wiki/Radio_frequency) hardware to create software-defined radios, or without hardware in a simulation-like environment. It is widely used in hobbyist, academic, and commercial environments to support both wireless communications research and real-world radio systems. It was orignally written by [Eric Blossom](https://en.wikipedia.org/wiki/Eric_Blossom) in C++, python in 2001. 
+
+<a href="https://ibb.co/3hgc2WC"><img src="https://i.ibb.co/dK8DF65/Screenshot-from-2023-08-08-00-13-36.png" alt="Screenshot-from-2023-08-08-00-13-36" border="0"></a> 
+
+Using this powerful open-source software, we had the ability to perform digital processing on the received signal and demodulate it. The simple code written was for receiving and processing FM signal in the VHF range and demodulating it. The processed signal is then sent to the audio sink block.
