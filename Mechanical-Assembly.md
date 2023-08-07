@@ -1,4 +1,4 @@
-The main frame of the Tracker is made out of 2020 Aluminium extrusion with a length of 20cm each. We use 3 way corners and 90 degree angles to bolt everything together. Both axis are made out of Aluminium pipes with an outer diameter of 38mm that run in two ball bearings with an inner diameter of 40mm. We printed an Adapter for the 38mm pipe beaca the 40mm pipe. The Bearings are hold on with a printed mount, that bolts onto the 2020 with four m4 bolts and hammer nuts each.
+The main frame of the Tracker is made out of 2020 Aluminium extrusion with a length of 20cm each. We use 3 way corners and 90 degree angles to bolt everything together. Both axis are made out of Aluminium pipes with an outer diameter of 38mm that run in two ball bearings with an inner diameter of 40mm. We printed an Adapter for the 38mm pipe. The Bearings are hold on with a printed mount, that bolts onto the 2020 with four m4 bolts and hammer nuts each.
 
 We used NEMA23 stepper motors (3A ones) to drive both axis that are mounted with metal brackets to the frame and have a GT2 20T pully on it. They are driven by TB6600 stepper drivers that are really cheap but seem to work great so far.
 
